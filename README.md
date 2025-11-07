@@ -1,2 +1,3 @@
 # github_ex
-Class excercise
+What are we doing here
+
